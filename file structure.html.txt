@@ -1,0 +1,10 @@
+/
+├── index.html          # Home page
+├── how-it-works.html   # How it Works page
+├── faq.html            # FAQ page
+├── styles.css          # Main stylesheet
+├── script.js           # Main JavaScript
+└── assets/
+    ├── sample1.mp4     # Sample video 1
+    ├── sample2.mp4     # Sample video 2
+    └── sample3.mp4     # Sample video 3

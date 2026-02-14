@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Clip Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>AI Video Clips</h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="how-it-works.html">How it Works</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <h2>Generate Free AI Video Clips</h2>
+            <p>Type a simple prompt and get a 3-5 second video clip instantly.</p>
+            <div class="input-container">
+                <input type="text" id="prompt-input" placeholder="e.g., girl walking on road center" />
+                <button id="generate-btn">Generate Video</button>
+            </div>
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Generating your video...</p>
+            </div>
+            <div id="video-output" class="hidden">
+                <video id="generated-video" controls></video>
+                <button id="download-btn">Download Video</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>100% Free AI Video Clips</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
